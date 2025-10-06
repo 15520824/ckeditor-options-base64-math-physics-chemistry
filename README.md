@@ -1,0 +1,1 @@
+# ckeditor-options-base64-math-physics-chemistry
